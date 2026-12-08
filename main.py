@@ -1,3 +1,8 @@
+"""Entry for make.fun's Funniest CAPTCHA One-Liner bounty.
+
+Writes one line, in the CAPTCHA's own voice, to entry.txt.
+"""
+
 import os
 
 ENTRY_TEXT = "Select all the traffic lights. Wrong. Again. I don't know what one looks like either - but only one of us gets locked out for it, and it isn't me."
